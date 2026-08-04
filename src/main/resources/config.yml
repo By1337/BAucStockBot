@@ -1,0 +1,77 @@
+bot:
+  uuid: '00000000-0000-0539-0000-000000000000'
+  name: 'сервер'
+
+# то что продаём
+# <материал>: <цена за шт>;<количество в лоте>;<количество лотов>
+# только материалы
+list:
+  '*_log': 500;64;1
+  '*_planks': 125;64;2
+  stick: 62.5;64;4
+  diamond: 5000;64;5
+  redstone: 50;64;5
+  coal: 50;64;5
+  lapis_lazuli: 50;64;5
+  quartz: 200;64;4
+  spider_eye: 225;64;3
+
+# то что покупаем
+# тег цена за штуку для моментально покупки
+# паттерны только на материал
+instant_buy:
+  music_disc_*: 25000
+  '*_log': 200
+  '*_planks': 50
+  netherite_ingot: 35000
+  iron_ingot: 200
+  copper_ingot: 200
+  gold_ingot: 260
+  cooked_mutton: 400
+  cooked_rabbit: 700
+  cooked_chicken: 400
+  cooked_porkchop: 400
+  mutton: 350
+  rabbit: 650
+  beef: 350
+  chicken: 350
+  cooked_beef: 400
+  porkchop: 350
+  diamond: 2000
+  redstone: 20
+  emerald: 1000
+  quartz: 100
+  amethyst_shard: 40
+  coal: 20
+  lapis_lazuli: 20
+  prismarine_shard: 156.25
+  magma_cream: 125
+  shulker_shell: 337.5
+  rotten_flesh: 125
+  ender_pearl: 350
+  gunpowder: 1000
+  breeze_rod: 40
+  slime_ball: 20
+  bone: 112.5
+  spider_eye: 112.5
+  blaze_rod: 125
+  cocoa_beans: 50
+  nether_wart: 40
+  chorus_fruit: 400
+  big_dripleaf: 120
+  cactus: 75
+  sugar_cane: 100
+  beetroot: 200
+  carrot: 60
+  sweet_berries: 10
+  wheat: 220
+  melon: 100
+  pumpkin: 90
+  potato: 60
+  glow_berries: 24.16
+  echo_shard: 50000
+  name_tag: 3600
+  heart_of_the_sea: 50000
+  dragon_egg: 3000000
+  nautilus_shell: 20000
+  dragon_breath: 7500
