@@ -86,7 +86,7 @@ public class Bot implements LocalChannelHandler {
                 }
             } else {
                 var best = findBestFilter(lot);
-                if (best != null && best.lprice >= lot.lprice_for_one) {
+                if (best != null && best.centsForOne >= lot.pricer.centsPriceForOne) {
                     new BuyLotTransaction(config.bot.uuid(), lot, lot.count())
                             .noGiveItem()
                             .infinityBalance()
@@ -143,7 +143,7 @@ public class Bot implements LocalChannelHandler {
             for (BuyFilter filter : list) {
                 if (visitedFilters.get(filter.id)) continue;
                 visitedFilters.set(filter.id);
-                if (best != null && best.lprice >= filter.lprice) continue;
+                if (best != null && best.centsForOne >= filter.centsForOne) continue;
                 if (!filter.filter.matches(lot.itemStack)) continue;
                 best = filter;
             }
@@ -158,7 +158,7 @@ public class Bot implements LocalChannelHandler {
 
     }
 
-    private record BuyFilter(int id, SearchFilter filter, long lprice) {
+    private record BuyFilter(int id, SearchFilter filter, long centsForOne) {
     }
 
     private static class BotListData {
