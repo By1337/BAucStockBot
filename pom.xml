@@ -7,6 +7,7 @@
 
     <properties>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+        <bauction.version>1.2</bauction.version>
     </properties>
 
     <pluginRepositories>
@@ -98,7 +99,7 @@
         <dependency>
             <groupId>dev.by1337.auc</groupId>
             <artifactId>BAuctionV2</artifactId>
-            <version>1.2</version>
+            <version>${bauction.version}</version>
             <scope>provided</scope>
         </dependency>
     </dependencies>
